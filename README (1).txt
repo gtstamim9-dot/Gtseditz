@@ -1,0 +1,1 @@
+Place optional public image assets here. The Admin Panel accepts public HTTPS image URLs; no file upload is performed by the site.
